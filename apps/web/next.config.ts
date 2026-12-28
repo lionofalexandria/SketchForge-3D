@@ -22,6 +22,9 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true
   },
+  // Every `next build` / `next dev` here passes `--webpack`: Next 16 defaults to
+  // Turbopack, which ignores this hook and cannot alias a module to `false`.
+  //
   // brepjs (loaded lazily by the STEP exporter) ships an auto-init helper that
   // tries optional kernel backends via guarded `import().catch()`. We only install
   // and use occt-wasm, so silence the resolution warnings for the backends we omit.
