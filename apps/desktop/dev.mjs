@@ -65,7 +65,7 @@ const url = `http://127.0.0.1:${port}`;
 
 const nextProcess = spawn(
   process.execPath,
-  [nextBin, "dev", "apps/web", "-H", "127.0.0.1", "-p", String(port)],
+  [nextBin, "dev", "apps/web", "--webpack", "-H", "127.0.0.1", "-p", String(port)],
   {
     cwd: repoRoot,
     stdio: "inherit",

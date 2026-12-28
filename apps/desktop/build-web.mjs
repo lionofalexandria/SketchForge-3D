@@ -26,7 +26,7 @@ function runNode(args, env = process.env) {
 }
 
 runNode([copyOcctScript]);
-runNode([nextBin, "build", "apps/web"], {
+runNode([nextBin, "build", "apps/web", "--webpack"], {
   ...process.env,
   SKETCHFORGE_DOCKER_BUILD: "true",
   NEXT_TELEMETRY_DISABLED: "1",
